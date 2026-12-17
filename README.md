@@ -57,4 +57,5 @@
 **[Т-Банк](https://t.tb.ru/pm_short/58J1veQ08pn)**.
 
 **Озон Банк**
-![QR for donate](./donate.png)
+
+![QR for donate](./donate.png#width=200)
