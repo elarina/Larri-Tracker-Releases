@@ -58,4 +58,4 @@
 
 **Озон Банк**
 
-![QR for donate](./donate.png#width=200)
+<img src="./donate.png" alt="QR for donate" width="150">
